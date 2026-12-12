@@ -64,9 +64,9 @@
     border-bottom:1px solid var(--line);
   }
   .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-  .brand b{font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;display:block;line-height:1.3}
-  .brand small{display:block;font-size:11px;letter-spacing:.3em;color:var(--ink-soft);text-transform:uppercase;margin-top:2px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+  .brand b{font-size:22px;letter-spacing:.12em;text-transform:uppercase;font-weight:400;display:block;line-height:1;white-space:nowrap}
+  @media(max-width:420px){.brand b{font-size:17px;letter-spacing:.1em}}
   nav.links{display:flex;gap:30px}
   nav.links a{
     color:var(--ink-soft);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
@@ -80,7 +80,7 @@
   .hero .wrap{position:relative}
   .hero h1{font-size:clamp(38px,7vw,80px);line-height:1.08;margin:22px 0 30px}
   .hero h1 span{display:block;white-space:nowrap}
-  @media(max-width:600px){.watermark{width:62vw;top:24px;right:16px;transform:none}.hero{padding:64px 0 80px}.hero .kicker{letter-spacing:.22em}}
+  @media(max-width:600px){.watermark{width:62vw;top:24px;right:16px;transform:none}.hero{padding:64px 0 80px}.hero .kicker{letter-spacing:.16em;font-size:11px;white-space:nowrap}}
   .hero p{max-width:52ch;color:var(--ink-soft);font-size:19px}
   .hero .rule{width:88px;height:1px;background:var(--seal);margin:34px 0}
 
@@ -176,7 +176,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top">
       <span class="stamp"><img src="logo.png" alt="Svamp Farm Öland" width="36" height="33"></span>
-      <span><b>Svamp Farm Öland</b><small>Färjestaden · Öland</small></span>
+      <b>Svamp Farm Öland</b>
     </a>
     <nav class="links" aria-label="Huvudmeny">
       <a href="#om">Om oss</a>
