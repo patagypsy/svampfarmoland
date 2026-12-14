@@ -149,6 +149,9 @@
   .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 26px;margin-top:10px;border:1.5px solid var(--seal);color:var(--seal);text-decoration:none;font-size:14px;letter-spacing:.16em;text-transform:uppercase;transition:all .3s}
   .btn:hover,.btn:focus-visible{background:var(--seal);color:var(--paper)}
   .mail{display:block;margin-top:14px;font-size:15px;color:var(--ink-soft)}
+  .course-note{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+  .course-note p{color:var(--ink-soft);margin-bottom:8px}
+  .craft h3+p{margin-top:16px}
   /* Recept */
   .recipes{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;align-items:start}
   @media(max-width:800px){.recipes{grid-template-columns:1fr}}
@@ -181,6 +184,7 @@
     <nav class="links" aria-label="Huvudmeny">
       <a href="#om">Om oss</a>
       <a href="#hantverk">Så arbetar vi</a>
+      <a href="#kurser">Kurser</a>
       <a href="#recept">Recept</a>
       <a href="#hitta">Hitta oss</a>
       <a href="#kontakt">Kontakt</a>
@@ -204,6 +208,7 @@
       <p class="kicker">Om oss</p>
       <h2>Vi skapar förutsättningarna.<br>Resten sköter naturen.</h2>
       <p class="lede">Vi odlar svamp och gör umamisås i liten skala, i Färjestaden på Öland. Svampen växer på stockar och såsen får fermentera i ekfat. Vi skapar förutsättningarna, naturen sköter resten.</p>
+      <p class="lede" style="margin-top:18px">Vi tror att alla som vill kan odla svamp – utan laboratorium, utan plast och utan krångel. Därför testar vi enkla, naturliga metoder här hos oss och delar gärna med oss av det vi lär oss. Svampen vet bäst. Vi ger den bara en plats att växa.</p>
     </div>
     <figure class="photo"><img src="korg.jpg" alt="Korg med shiitake och papperspåsar med Svamp Farm Ölands logotyp" loading="lazy"><figcaption>Torkad svamp, packad för hand.</figcaption></figure>
   </div>
@@ -256,7 +261,31 @@
   </div>
 </section>
 
-<section id="recept">
+<section id="kurser">
+  <div class="wrap">
+    <p class="kicker">Kurser</p>
+    <h2>Lär dig odla svamp</h2>
+    <p class="lede">Alla kan odla svamp. Det behövs inget labb – bara lite trä, en skuggig plats och tålamod. På våra kurser visar vi hur.</p>
+    <div class="craft-grid">
+      <div class="craft">
+        <div class="glyph">Kurs 1</div>
+        <h3>Stockodling</h3>
+        <p>Lär dig odla svamp på stammar och grenar: vilka arter och vilket virke som passar, hur du ympar och var stocken ska ligga. Du tar med dig en egen ympad stock hem.</p>
+      </div>
+      <div class="craft">
+        <div class="glyph">Kurs 2</div>
+        <h3>Svampbädd &amp; totem</h3>
+        <p>Vi anlägger en svampbädd i flis och bygger en svamptotem av stamskivor – två enkla sätt att odla svamp i trädgården.</p>
+      </div>
+    </div>
+    <div class="course-note">
+      <p>Kurserna hålls på svenska, tyska eller engelska. Datum och priser för 2027 kommer snart.</p>
+      <a class="btn" href="mailto:info@svampfarmoland.se?subject=Intresse%20kurs%202027">Anmäl intresse</a>
+    </div>
+  </div>
+</section>
+
+<section class="cycle" id="recept">
   <div class="wrap">
     <p class="kicker">Recept</p>
     <h2>Två enkla rätter.</h2>
@@ -284,7 +313,7 @@
   </div>
 </section>
 
-<section class="cycle" id="hitta">
+<section id="hitta">
   <div class="wrap">
     <p class="kicker">Här finns vi</p>
     <h2>Hitta oss hos.</h2>
